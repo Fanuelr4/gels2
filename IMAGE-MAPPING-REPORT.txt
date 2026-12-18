@@ -1,0 +1,34 @@
+GELS WEBSITE — IMAGE MAPPING CORRECTION
+
+The existing GELS site layout, HTML page structure, CSS, JavaScript, navigation, and interactions were retained. Only image src/alt attributes were adjusted where the previous mapping did not match the page subject.
+
+Image mapping principles:
+- Agriculture / greenhouse crop production: farming.jpg
+- Agribusiness / crop commodities: agri2.jpg
+- Farmer learning and training: farmc.jpg; gt.jpg for training presentation
+- Marine mammals: Dolphins.jpg; seals thumb.jpg remains in the marine mammals gallery
+- Marine biodiversity: fiii.jpg (reef fish); Fish.png remains freshwater/ornamental fish gallery content
+- Aquaculture / practical animal care: hq720.jpg
+- Wildlife: Nyala.jpg, Korki.jpg, redfox.png, dear.jpg
+
+Important source limitations:
+- No verified whale photograph was found in the accessible source gallery; the marine mammals page therefore uses the actual dolphin photograph, and the gallery also includes the actual seal photograph.
+- No verified livestock-specific photograph was found in the accessible source gallery. The livestock page uses the genuine farmer-training photograph and its alt text accurately describes training, not livestock.
+- No photograph explicitly documenting research, irrigation infrastructure, or a completed project was verified. Those pages use only a relevant source image with a literal description of what it depicts; the imagery is not presented as proof of a completed project or research activity.
+- Source gallery items explicitly labelled as placeholders and unrelated Unsplash stock imagery were not introduced as original organizational photographs.
+
+All 25 HTML pages remain present. css/styles.css and js/site.js are unchanged from the supplied GELS project.
+
+
+IMAGE DISPLAY / FIT REFINEMENT
+- Topic photographs preserve their natural aspect ratio and are not forcibly cropped.
+- Gallery and team photographs use consistent 4:3 frames with cover fitting to avoid stretching.
+- Focal positioning is tuned for dolphins, seals, mountain nyala, antelope, foxes and deer.
+- Responsive sizing is retained for mobile screens; image decoding is asynchronous.
+- CSS does not artificially sharpen or upscale source photographs. Actual source resolution determines maximum visual clarity.
+
+
+DECEMBER 2026 PRESENTATION CLEANUP
+Removed non-essential or weakly matched standalone topic banners from: about.html, animal-feeding.html, climate-resilience.html, company-history.html, consulting.html, contact.html, environmental-management.html, livestock-management.html, mission.html, projects.html, research.html, team.html, vision.html, water-irrigation.html, wildlife-marine-health.html.
+The Our Team page no longer has the unrelated farmer-training banner above its introduction; the six relevant expertise cards remain.
+Image surround backgrounds are white to match the body background. Images retain their proportions; no stretching or artificial upscaling was applied.
